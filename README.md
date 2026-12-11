@@ -3,5 +3,5 @@ Trabalho feito por duas pessoas um ficou com a parte artistica e outra focada na
 
 
 Integrantes:
-Andre Barbosa(Ratel)
+Andre Barbosa(Ratel),
 Maria Emanuele Ribeiro Cardoso (Jean)
